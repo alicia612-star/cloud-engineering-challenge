@@ -1,3 +1,4 @@
+
 The key skills I want to learn;
 Automation(Scripting)-to use linux command to perform repetitive tasks
 Containers(Dockers)-to put apps in containers so that they work perfectly
@@ -11,3 +12,5 @@ career goals
 cloud engineer -to build and maintain the digital servers
 Security specialist-to hunt for vulnerabilities and stop hackers
 Devops Engineer-they manage the automation
+
+FUTURE CLOUD ROLE-CLOUD ENGINEER

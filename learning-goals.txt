@@ -1,0 +1,13 @@
+The key skills I want to learn;
+Automation(Scripting)-to use linux command to perform repetitive tasks
+Containers(Dockers)-to put apps in containers so that they work perfectly
+in any computer anywhere
+Orchestration(Kubernetes)-managing hundreds of those containers so that 
+they dont crash
+Security-setting up firewalls and IAM to ensure only authorised people
+can get in
+
+career goals
+cloud engineer -to build and maintain the digital servers
+Security specialist-to hunt for vulnerabilities and stop hackers
+Devops Engineer-they manage the automation
